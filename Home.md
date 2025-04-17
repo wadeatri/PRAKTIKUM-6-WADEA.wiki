@@ -7,12 +7,18 @@ a. Sebutkan nama-nama proses yang bukan root
 b. Tulis PID dan COMMAND dari proses yang paling banyak menggunakan CPU time
 c. Sebutkan buyut proses dan PID dari proses tersebut .
 d. Sebutkan beberapa proses daemon
-e. Pada prompt login lakukan hal-hal sebagai berikut :
+e. Pada prompt login lakukan hal-hal sebagai berikut 👍 
+
 $ csh
+
 $ who
+
 $ bash
+
 $ ls
+
 $ sh
+
 $ ps
 ![p6 no 1;1 - Copy](https://github.com/user-attachments/assets/f58049ed-5d73-4eba-b590-5195cd9f8283)
 ![p6 n01;2](https://github.com/user-attachments/assets/f01852e8-16dc-44b7-9f8d-0bf3cad165f8)
